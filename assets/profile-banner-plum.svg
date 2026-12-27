@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Sofía Provvisionato — Data Analytics Portfolio</title>
+<desc id="desc">Deep plum banner with a dusty rose and lavender network of connected nodes, presenting Sofía's name and focus on Python, SQL and Power BI.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2A2137"/>
+    <stop offset="1" stop-color="#49354D"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#E6AFC3"/>
+    <stop offset="1" stop-color="#C8B9E7"/>
+  </linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#EFE0EF" stroke-opacity=".055"/>
+  </pattern>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#background)"/>
+<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<path d="M68 62H122" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+<text x="68" y="102" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="3" fill="#EBC1D1">DATA ANALYTICS PORTFOLIO</text>
+<text x="65" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="59" font-weight="bold" fill="#FFF8FA">Sofía Provvisionato</text>
+<text x="68" y="216" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#E6D9E9">Data Science student · University of Buenos Aires</text>
+<rect x="68" y="249" width="376" height="43" rx="9" fill="#FFFFFF" fill-opacity=".075" stroke="#DEAEC5" stroke-opacity=".42"/>
+<text x="85" y="277" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#F6DDEA">Python  ·  SQL  ·  Power BI</text>
+<g fill="none">
+  <path d="M792 68L864 118L949 61L1037 115L1127 78M792 68L800 190L864 118L941 200L1037 115L1124 205L1127 78M800 190L872 269L941 200L1023 272L1124 205M864 118L949 61L941 200L872 269M949 61L1037 115L941 200L1023 272" stroke="#DDB3D2" stroke-width="1.7" opacity=".65"/>
+  <circle cx="941" cy="200" r="94" stroke="#E6C9E2" stroke-width="1" opacity=".16"/>
+  <circle cx="941" cy="200" r="56" stroke="#E6C9E2" stroke-width="1" opacity=".22"/>
+</g>
+<g fill="#BEAFE3" stroke="#49354D" stroke-width="3">
+  <circle cx="792" cy="68" r="7"/><circle cx="800" cy="190" r="9"/>
+  <circle cx="949" cy="61" r="8"/><circle cx="1037" cy="115" r="11"/>
+  <circle cx="1127" cy="78" r="7"/><circle cx="1124" cy="205" r="8"/>
+  <circle cx="1023" cy="272" r="9"/><circle cx="872" cy="269" r="7"/>
+</g>
+<g fill="#F2BACD" stroke="#58405B" stroke-width="4"><circle cx="864" cy="118" r="12"/><circle cx="941" cy="200" r="16"/></g>
+</svg>
