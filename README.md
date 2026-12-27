@@ -1,4 +1,4 @@
-![Sofía Provvisionato — Data Analytics Portfolio | University of Buenos Aires | Python, SQL and Power BI](./assets/profile-banner.svg)
+![Sofía Provvisionato — Data Analytics Portfolio | University of Buenos Aires | Python, SQL and Power BI](./assets/profile-banner-plum.svg)
 
 ## About me
 
