@@ -27,12 +27,6 @@ Academic project focused on cleaning and integrating official datasets related t
 
 **Tools:** Python · SQL · pandas · DuckDB · matplotlib
 
-### [Power BI — Data analytics and dashboards](https://github.com/sofiprovvi/PowerBI)
-
-A collection of analytics and visualization exercises using business and investment datasets, with a focus on transforming data and building reports.
-
-**Tools:** Power BI · Power Query · DAX
-
 ### [Supervised classification — Fashion-MNIST](https://github.com/sofiprovvi/LaboDeDatos__TP/tree/main/TP2)
 
 Exploratory analysis and binary/multiclass classification using k-nearest neighbors and decision trees, with cross-validation, evaluation metrics and confusion matrices.
@@ -44,6 +38,14 @@ Exploratory analysis and binary/multiclass classification using k-nearest neighb
 A computational linear algebra project applying matrix decompositions, eigenvalues and eigenvectors to investigate communities in a network of museums, supported by network and geographic visualization.
 
 **Tools:** Python · NumPy · pandas · GeoPandas · NetworkX
+
+## Additional training
+
+### [Power BI — Coursework and practical exercises](https://github.com/sofiprovvi/PowerBI)
+
+Course-based exercises from Santander Open Academy, including data transformation, modeling and reporting practice. This repository documents my Power BI training rather than an independent portfolio project.
+
+**Tools:** Power BI · Power Query · DAX
 
 ## Let's connect
 
