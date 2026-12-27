@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="1200" height="206" role="img" aria-labelledby="title">
+<title id="title">Core toolkit: Data analytics — Python, SQL, pandas and DuckDB; Business intelligence — Power BI, Power Query and DAX; Machine learning and modeling — scikit-learn, NumPy and SciPy.</title>
+<g font-family="Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="384" height="206" rx="16" fill="#E9DDF6"/>
+  <rect x="408" y="0" width="384" height="206" rx="16" fill="#F5DCE7"/>
+  <rect x="816" y="0" width="384" height="206" rx="16" fill="#DCECE8"/>
+  <g fill="#50385E">
+    <rect x="24" y="24" width="41" height="41" rx="10" fill="#74568A"/>
+    <g stroke="#FFF" fill="none" stroke-width="2.4" stroke-linecap="round">
+      <path d="M33 36h23M33 43h23M33 50h23M40 32v23M49 32v23" />
+    </g>
+    <text x="78" y="51" font-size="24" font-weight="bold">DATA ANALYTICS</text>
+    <text x="24" y="117" font-size="34" font-weight="bold">Python · SQL</text>
+    <text x="26" y="161" font-size="24">pandas · DuckDB</text>
+    <rect x="26" y="179" width="92" height="5" rx="2.5" fill="#9D7CC0"/>
+  </g>
+  <g fill="#713F58">
+    <rect x="432" y="24" width="41" height="41" rx="10" fill="#AD627E"/>
+    <g stroke="#FFF" fill="none" stroke-width="2.5" stroke-linecap="round">
+      <path d="M442 54V44m8 10V34m8 20V39m8 15V30"/>
+    </g>
+    <text x="487" y="51" font-size="24" font-weight="bold">BI &amp; REPORTING</text>
+    <text x="432" y="117" font-size="34" font-weight="bold">Power BI</text>
+    <text x="434" y="161" font-size="24">Power Query · DAX</text>
+    <rect x="434" y="179" width="92" height="5" rx="2.5" fill="#CC91A8"/>
+  </g>
+  <g fill="#365E59">
+    <rect x="840" y="24" width="41" height="41" rx="10" fill="#508D87"/>
+    <g fill="none" stroke="#FFF" stroke-width="2.3" stroke-linecap="round"><path d="M851 48l8-12 9 13 4-10"/></g>
+    <g fill="#FFF"><circle cx="851" cy="48" r="3"/><circle cx="859" cy="36" r="3"/><circle cx="868" cy="49" r="3"/><circle cx="872" cy="39" r="3"/></g>
+    <text x="895" y="51" font-size="23" font-weight="bold">MACHINE LEARNING</text>
+    <text x="840" y="117" font-size="34" font-weight="bold">scikit-learn</text>
+    <text x="842" y="161" font-size="24">NumPy · SciPy</text>
+    <rect x="842" y="179" width="92" height="5" rx="2.5" fill="#82BAB1"/>
+  </g>
+</g>
+</svg>
