@@ -12,16 +12,26 @@ I'm also a published author. My first poetry book, *Chica Manantial*, was publis
 
 ## Technical skills
 
-| Area | Tools and methods |
-| :--- | :--- |
-| Data analysis & querying | Python, SQL, pandas, NumPy, DuckDB |
-| Business intelligence & visualization | Power BI, Power Query, DAX, matplotlib, seaborn |
-| Machine learning | scikit-learn, exploratory data analysis, classification, cross-validation, model evaluation |
-| Computational & development tools | Jupyter Notebook, Git, GitHub, Java |
+![Core toolkit: Python, SQL, pandas and DuckDB; Power BI, Power Query and DAX; scikit-learn, NumPy and SciPy](./assets/technical-toolkit.svg)
+
+| Area | Tools | Specific skills |
+| :--- | :--- | :--- |
+| **Programming** | Python, SQL, Java, Haskell | Data-oriented programming, object-oriented and functional programming, algorithmic problem solving |
+| **Data preparation & EDA** | pandas, NumPy, DuckDB | Data cleaning, duplicate detection, transformation, exploratory data analysis, data quality and working with CSV datasets |
+| **Databases & querying** | SQL, DuckDB, relational algebra | Relational data modeling, joins, grouping and aggregation, exploratory SQL queries |
+| **Visualization** | Matplotlib, Seaborn, GeoPandas, NetworkX | Exploratory charts, distribution and relationship analysis, geographic and network visualization |
+| **Business intelligence** | Power BI, Power Query, DAX | Data transformation, data modeling, report creation and calculated measures (coursework) |
+| **Machine learning** | scikit-learn | Supervised classification (k-nearest neighbors, decision trees), train/test splits, K-fold cross-validation, accuracy, precision, recall and confusion matrices |
+| **Computational mathematics** | NumPy, SciPy, NetworkX | Linear algebra, LU decomposition, eigenvalue methods, PageRank, graph Laplacians and spectral community detection |
+| **Development workflow** | Jupyter Notebook, Git, GitHub, LaTeX | Notebooks, version control, technical documentation and reproducible academic analysis |
+
+**Communication:** technical writing, interpretation of results, clear reporting, critical thinking and attention to detail.
 
 ## Selected projects
 
 ### [Public data analysis and data quality](https://github.com/sofiprovvi/LaboDeDatos__TP/tree/main/TP1)
+
+![Data quality and SQL](./assets/topic-data-quality.svg)
 
 Academic project focused on cleaning and integrating official datasets related to population, educational institutions and public libraries. Includes relational data modeling, SQL queries and data visualization to explore the quality and structure of the data.
 
@@ -29,11 +39,15 @@ Academic project focused on cleaning and integrating official datasets related t
 
 ### [Supervised classification — Fashion-MNIST](https://github.com/sofiprovvi/LaboDeDatos__TP/tree/main/TP2)
 
+![Machine learning](./assets/topic-machine-learning.svg)
+
 Exploratory analysis and binary/multiclass classification using k-nearest neighbors and decision trees, with cross-validation, evaluation metrics and confusion matrices.
 
 **Tools:** Python · scikit-learn · pandas · matplotlib
 
 ### [Museum networks and spectral community detection](https://github.com/sofiprovvi/ALC__TP)
+
+![Network analysis](./assets/topic-network-analysis.svg)
 
 A computational linear algebra project applying matrix decompositions, eigenvalues and eigenvectors to investigate communities in a network of museums, supported by network and geographic visualization.
 
