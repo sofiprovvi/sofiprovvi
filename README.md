@@ -2,30 +2,44 @@
 
 ## About me
 
-I'm a **Data Science student at the University of Buenos Aires (UBA)**, and I have earned the intermediate degree *Bachiller Universitario en Ciencias de Datos*.
+- **Data Science student — University of Buenos Aires (UBA).** I have earned the intermediate degree *Bachiller Universitario en Ciencias de Datos*.
+- My academic projects combine programming, mathematics and statistics with data cleaning, exploratory analysis, visualization and machine learning.
+- **Published author:** *Chica Manantial* (Caburé Libros, 2025). Writing strengthens my ability to communicate findings, think critically and make complex ideas accessible.
+- **Currently seeking:** a Data Analyst internship or an entry-level Data Analytics / Business Intelligence role.
 
-My academic work combines programming, mathematics and statistics with hands-on experience in data cleaning, exploratory analysis, visualization and machine learning. I'm interested in using data to understand real-world problems and communicate findings clearly.
-
-I'm also a published author. My first poetry book, *Chica Manantial*, was published in 2025 by Caburé Libros. Writing complements my technical training by strengthening my attention to detail, critical thinking and ability to make complex ideas accessible.
-
-**Currently seeking:** a Data Analyst internship or an entry-level Data Analytics / Business Intelligence role.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-316D9A?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sofia-provvisionato/) [![Science and literature newsletter](https://img.shields.io/badge/Science%20%26%20literature%20newsletter-A65B79?style=for-the-badge&logo=substack&logoColor=white)](https://sofiaprovvisionato.substack.com/)
 
 ## Technical skills
 
-![Core toolkit: Python, SQL, pandas and DuckDB; Power BI, Power Query and DAX; scikit-learn, NumPy and SciPy](./assets/technical-toolkit.svg)
+**Programming & databases**
 
-| Area | Tools | Specific skills |
-| :--- | :--- | :--- |
-| **Programming** | Python, SQL, Java, Haskell | Data-oriented programming, object-oriented and functional programming, algorithmic problem solving |
-| **Data preparation & EDA** | pandas, NumPy, DuckDB | Data cleaning, duplicate detection, transformation, exploratory data analysis, data quality and working with CSV datasets |
-| **Databases & querying** | SQL, DuckDB, relational algebra | Relational data modeling, joins, grouping and aggregation, exploratory SQL queries |
-| **Visualization** | Matplotlib, Seaborn, GeoPandas, NetworkX | Exploratory charts, distribution and relationship analysis, geographic and network visualization |
-| **Business intelligence** | Power BI, Power Query, DAX | Data transformation, data modeling, report creation and calculated measures (coursework) |
-| **Machine learning** | scikit-learn | Supervised classification (k-nearest neighbors, decision trees), train/test splits, K-fold cross-validation, accuracy, precision, recall and confusion matrices |
-| **Computational mathematics** | NumPy, SciPy, NetworkX | Linear algebra, LU decomposition, eigenvalue methods, PageRank, graph Laplacians and spectral community detection |
-| **Development workflow** | Jupyter Notebook, Git, GitHub, LaTeX | Notebooks, version control, technical documentation and reproducible academic analysis |
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-7B4D80?style=for-the-badge) ![Java](https://img.shields.io/badge/Java-A35D47?style=for-the-badge&logo=openjdk&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5D4F85?style=for-the-badge&logo=haskell&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-916C24?style=for-the-badge&logo=duckdb&logoColor=white)
 
-**Communication:** technical writing, interpretation of results, clear reporting, critical thinking and attention to detail.
+Data-oriented programming, object-oriented and functional programming, algorithmic problem solving, relational algebra and modeling, SQL joins, grouping and aggregation.
+
+**Data analysis & visualization**
+
+![pandas](https://img.shields.io/badge/pandas-52345E?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-466CA5?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-4D7E9B?style=for-the-badge) ![Seaborn](https://img.shields.io/badge/Seaborn-447F82?style=for-the-badge) ![GeoPandas](https://img.shields.io/badge/GeoPandas-467858?style=for-the-badge&logo=geopandas&logoColor=white)
+
+Data cleaning, duplicate detection, transformation, exploratory data analysis (EDA), data quality, CSV datasets, distribution and relationship analysis, and geospatial and network visualization.
+
+**Business intelligence — coursework**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-967023?style=for-the-badge) ![Power Query](https://img.shields.io/badge/Power%20Query-B87791?style=for-the-badge) ![DAX](https://img.shields.io/badge/DAX-7B4D80?style=for-the-badge)
+
+Data transformation, data modeling, report creation and calculated measures.
+
+**Machine learning & computational mathematics**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-C66C43?style=for-the-badge&logo=scikitlearn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-526BA2?style=for-the-badge&logo=scipy&logoColor=white) ![NetworkX](https://img.shields.io/badge/NetworkX-57806C?style=for-the-badge)
+
+K-nearest neighbors, decision trees, train/test splits, K-fold cross-validation, accuracy, precision, recall, confusion matrices, LU decomposition, eigenvalue methods, PageRank, graph Laplacians and spectral community detection.
+
+**Development & documentation**
+
+![Jupyter](https://img.shields.io/badge/Jupyter-C16B42?style=for-the-badge&logo=jupyter&logoColor=white) ![Git](https://img.shields.io/badge/Git-B95F59?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-47435A?style=for-the-badge&logo=github&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-427B77?style=for-the-badge&logo=latex&logoColor=white)
+
+Reproducible notebooks, version control, technical writing, interpretation of results and clear reporting.
 
 ## Selected projects
 
